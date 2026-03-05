@@ -1,0 +1,14 @@
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\bin\Debug\net8.0\GuF.exe
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\bin\Debug\net8.0\GuF.deps.json
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\bin\Debug\net8.0\GuF.runtimeconfig.json
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\bin\Debug\net8.0\GuF.dll
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\bin\Debug\net8.0\GuF.pdb
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.GeneratedMSBuildEditorConfig.editorconfig
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.AssemblyInfoInputs.cache
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.AssemblyInfo.cs
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.csproj.CoreCompileInputs.cache
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.dll
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\refint\GuF.dll
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.pdb
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\GuF.genruntimeconfig.cache
+G:\projects\2407СА2 Разработка программных модулей 6 семестр\GuF\obj\Debug\net8.0\ref\GuF.dll

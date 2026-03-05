@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\services\\icomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:services\\icomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\models\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:models\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\services\\computerbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:services\\computerbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\services\\officecomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:services\\officecomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\services\\prototyperegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:services\\prototyperegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\services\\homecomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:services\\homecomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\services\\gamingcomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:services\\gamingcomputerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|g:\\projects\\2407\u0441\u04302 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\guf\\guf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{46AAFD74-8D7F-47EE-8115-F833B3EDF842}|GuF.csproj|solutionrelative:guf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAI0BAAAAAAAAAAAowLkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-05T14:54:27.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAgwFcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:44:23.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrototypeRegistry.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\PrototypeRegistry.cs",
+              "RelativeDocumentMoniker": "Services\\PrototypeRegistry.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\PrototypeRegistry.cs",
+              "RelativeToolTip": "Services\\PrototypeRegistry.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:41:31.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IComputerFactory.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\IComputerFactory.cs",
+              "RelativeDocumentMoniker": "Services\\IComputerFactory.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\IComputerFactory.cs",
+              "RelativeToolTip": "Services\\IComputerFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:41:09.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeComputerFactory.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\HomeComputerFactory.cs",
+              "RelativeDocumentMoniker": "Services\\HomeComputerFactory.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\HomeComputerFactory.cs",
+              "RelativeToolTip": "Services\\HomeComputerFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:41:24.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GamingComputerFactory.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\GamingComputerFactory.cs",
+              "RelativeDocumentMoniker": "Services\\GamingComputerFactory.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\GamingComputerFactory.cs",
+              "RelativeToolTip": "Services\\GamingComputerFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:41:19.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OfficeComputerFactory.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\OfficeComputerFactory.cs",
+              "RelativeDocumentMoniker": "Services\\OfficeComputerFactory.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\OfficeComputerFactory.cs",
+              "RelativeToolTip": "Services\\OfficeComputerFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:41:14.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ComputerBuilder.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\ComputerBuilder.cs",
+              "RelativeDocumentMoniker": "Services\\ComputerBuilder.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Services\\ComputerBuilder.cs",
+              "RelativeToolTip": "Services\\ComputerBuilder.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:41:04.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GuF.csproj",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\GuF.csproj",
+              "RelativeDocumentMoniker": "GuF.csproj",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\GuF.csproj",
+              "RelativeToolTip": "GuF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T14:36:25.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Computer.cs",
+              "DocumentMoniker": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Models\\Computer.cs",
+              "RelativeDocumentMoniker": "Models\\Computer.cs",
+              "ToolTip": "G:\\projects\\2407\u0421\u04102 \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043D\u044B\u0445 \u043C\u043E\u0434\u0443\u043B\u0435\u0439 6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\GuF\\Models\\Computer.cs",
+              "RelativeToolTip": "Models\\Computer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:36:14.156Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
